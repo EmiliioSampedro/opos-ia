@@ -1,0 +1,18 @@
+○ oposiciones.service - Buscador Semántico Oposiciones
+     Loaded: loaded (]8;;file://vmi3145737/etc/systemd/system/oposiciones.service/etc/systemd/system/oposiciones.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: inactive (dead) since Sat 2026-03-14 01:27:46 CET; 34min ago
+   Duration: 25min 52.507s
+    Process: 14501 ExecStart=/var/www/oposiciones/venv/bin/python /var/www/oposiciones/app_produccion.py (code=killed, signal=TERM)
+   Main PID: 14501 (code=killed, signal=TERM)
+        CPU: 13.781s
+
+Mar 14 01:03:59 vmi3145737 python[14501]: 2026-03-14 01:03:59,209 - DEBUG - Metadata keys: dict_keys(['articulo', 'punto', 'titulo', 'titulo_estructural', 'texto_corto'])
+Mar 14 01:03:59 vmi3145737 python[14501]: 2026-03-14 01:03:59,209 - INFO - ✅ Respuesta preparada con 5 resultados
+Mar 14 01:03:59 vmi3145737 python[14501]: 2026-03-14 01:03:59,210 - INFO - 79.112.60.60 - - [14/Mar/2026 01:03:59] "POST /api/buscar HTTP/1.1" 200 -
+Mar 14 01:24:55 vmi3145737 python[14501]: 2026-03-14 01:24:55,953 - ERROR - 18.97.19.183 - - [14/Mar/2026 01:24:55] code 400, message Bad request version ("N¤kg\x07\x8bðUQtBå²¼\x00V\x13\x02\x13\x03\x13\x01À,À0À+À/Ì©Ì¨\x00\x9f\x00\x9eÌªÀ¯À\xadÀ®À¬À$À(À#À'À")
+Mar 14 01:24:55 vmi3145737 python[14501]: 2026-03-14 01:24:55,958 - INFO - 18.97.19.183 - - [14/Mar/2026 01:24:55] "\x16\x03\x01\x02\x00\x01\x00\x01ü\x03\x03\x97\x85Ð²Ïg>\x12´&#²±\x18-Ì\x8f^\x11BÖl¤Õñ\x953Î=\x17w\x90 Û\x86AÂI>àQùë\x16\x1a\x10\x07+\x07D\x1fN¤kg\x07\x8bðUQtBå²¼\x00V\x13\x02\x13\x03\x13\x01À,À0À+À/Ì©Ì¨\x00\x9f\x00\x9eÌªÀ¯À­À®À¬À$À(À#À'À" 400 -
+Mar 14 01:24:56 vmi3145737 python[14501]: 2026-03-14 01:24:56,165 - INFO - 18.97.19.183 - - [14/Mar/2026 01:24:56] "GET / HTTP/1.1" 200 -
+Mar 14 01:27:45 vmi3145737 systemd[1]: Stopping oposiciones.service - Buscador Semántico Oposiciones...
+Mar 14 01:27:46 vmi3145737 systemd[1]: oposiciones.service: Deactivated successfully.
+Mar 14 01:27:46 vmi3145737 systemd[1]: Stopped oposiciones.service - Buscador Semántico Oposiciones.
+Mar 14 01:27:46 vmi3145737 systemd[1]: oposiciones.service: Consumed 13.781s CPU time, 433.3M memory peak, 0B memory swap peak.

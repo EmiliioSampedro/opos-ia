@@ -1,0 +1,76 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+🚀 Iniciando motor...
+🔄 Cargando modelo...
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 2551.83it/s]
+✅ Modelo listo
+✅ Conectado a opoujier
+📂 Caché cargado: 361 documentos
+ * Serving Flask app 'app_produccion'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://185.237.253.17:5000
+[33mPress CTRL+C to quit[0m
+88.12.170.150 - - [13/Mar/2026 10:05:34] "GET / HTTP/1.1" 200 -
+88.12.170.150 - - [13/Mar/2026 10:05:37] "[35m[1mPOST /api/buscar HTTP/1.1[0m" 500 -
+
+🔍 BÚSQUEDA: 'defensor del pueblo'
+============================================================
+
+🏛️ TÍTULOS RELACIONADOS: capitulo_IV
+
+⚡ FRASE COMPLETA DETECTADA: 'defensor del pueblo' (peso GLOBAL x7.0)
+   🌍 Aplicado peso global x7.0 a TODOS los tokens
+
+🔧 APLICANDO PESOS BASE:
+   • defensor: 19.55 → 58.66 (x3.0)
+   • pueblo: 21.32 → 63.96 (x3.0)
+
+⚠️ PENALIZANDO TOKENS PROBLEMÁTICOS:
+
+💣 ELIMINACIÓN NUCLEAR: spanish(7.48), mexico(9.48)
+
+📌 EXPANSIÓN FINAL DE LA CONSULTA:
+   pueblo: 63.96
+   defensor: 58.66
+   defensor: 15.97
+   pueblo: 13.65
+   del: 11.89
+   colorado: 9.52
+   denver: 7.53
+   major: 6.31
+   barrio: 5.44
+   cerro: 5.07
+   stucco: 4.95
+   rivera: 4.67
+   brett: 4.54
+   scenic: 3.41
+
+⭐ BONUS A ARTÍCULOS PRINCIPALES:
+   ⭐ Artículo 54 (principal de capitulo_IV) x1.5
+
+📊 TOP 3 RESULTADOS:
+
+1. Artículo 54 - Defensor del Pueblo [capitulo_IV]
+   Similitud: 583.360
+   🔍 COINCIDEN EN:
+      • pueblo: 166.50
+      • defensor: 138.04
+      • defensor: 28.43
+      • pueblo: 20.74
+      • del: 12.30
+
+2. Artículo 162 - Legitimación recursos ante el Tribunal Constitucional [titulo_IX]
+   Similitud: 236.179
+   🔍 COINCIDEN EN:
+      • pueblo: 125.78
+      • defensor: 91.63
+      • defensor: 18.77
+
+3. Artículo 66 - Definición de las Cortes Generales [titulo_III]
+   Similitud: 173.558
+   🔍 COINCIDEN EN:
+      • pueblo: 120.77
+      • defensor: 51.45
+      • castro: 1.34
